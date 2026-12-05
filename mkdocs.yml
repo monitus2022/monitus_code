@@ -31,7 +31,7 @@ theme:
   features:
     - navigation.instant
     - navigation.tabs
-    - toc.integrate 
+    - navigation.indexes
     - navigation.top
     - content.tabs.link           # picking Windows switches every OS tab set
     - content.code.copy           # copy button on every code block
