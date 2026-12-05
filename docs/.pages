@@ -1,0 +1,6 @@
+nav:
+  - Home: index.md
+  - Codes: codes
+  - Labs: labs
+  - Tools: tools
+  - Resources: resources.md

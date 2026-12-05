@@ -1,5 +1,7 @@
 ---
 title: Home
+hide:
+  - navigation
 ---
 
 # My Codes
